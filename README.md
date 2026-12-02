@@ -1,5 +1,7 @@
 # Linear MD
 
+>👉 [Read my post on Medium explaining this project](https://medium.com/@hghcomphys/building-a-linear-scaling-molecular-dynamics-simulator-in-python-with-c-competitive-performance-ba1f77edb4ea)
+
 This repository shows my attempts on implementing a *linear-scaling* molecular dynamics (MD) simulation.
 The main focus is on improving performance using **cell list** and **neighbor list** methods, in comparison to my previous [simple MD](https://github.com/hghcomphys/simulational-physics/tree/master/simple_md) implementation. 
 These techniques reduce the computational complexity of force calculations from *O(N²)* to approximately *O(N)* for short-range interactions, where *N* is the number of atoms in the system.
